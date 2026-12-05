@@ -41,22 +41,162 @@ My goal is to transition into a **Systems Administrator** role, supporting secur
 
 I maintain a virtualized Windows infrastructure environment to strengthen my practical administration, troubleshooting, and infrastructure management skills.
 
-### 🏢 Lab Environment
+# 🏢 Enterprise System Administration Lab
+
+## Lab Overview
+
+This lab simulates a small enterprise IT environment built using Microsoft technologies. The environment is designed for hands-on experience with Active Directory, Windows Server administration, endpoint management, monitoring, backup and recovery, networking, and PowerShell automation.
+
+## Infrastructure
+
+| Server Name | Role | IP Address | Assignment |
+|------------|------|------------|------------|
+| DC01 | Active Directory, DNS, DHCP | 10.0.0.10 | Static |
+| FS01 | File Server | 10.0.0.20 | Static |
+| MECM01 | Microsoft Endpoint Configuration Manager (MECM/SCCM) | 10.0.0.30 | Static |
+| MON01 | Monitoring Server | 10.0.0.40 | Static |
+| BKP01 | Backup & Recovery Server | 10.0.0.50 | Static |
+| WIN11-01 | Administrator Workstation | DHCP | Dynamic |
+| WIN11-02 | User Workstation | DHCP | Dynamic |
+
+---
+
+## Network Configuration
 
 | Component | Configuration |
-|---|---|
-| Hypervisor | Oracle VirtualBox |
+|------------|---------------|
+| Hypervisor | Hyper-V |
+| Domain Name | corp.sysadminlab.local |
+| Network Subnet | 10.0.0.0/24 |
+| DNS Server | 10.0.0.10 |
+| DHCP Scope | 10.0.0.100 - 10.0.0.200 |
 | Server OS | Windows Server 2025 |
-| Domain Controller | DC01 |
-| Active Directory Domain | sysadminlab.local |
-| Server IP Address | 10.0.2.15 |
-| Client OS | Windows 11 |
-| Virtual Network | SysAdminLab NAT Network |
-| Network Subnet | 10.0.2.0/24 |
-| Core Services | Active Directory Domain Services, DNS |
+| Client OS | Windows 11 Enterprise |
 
-All configurations are performed in an isolated training environment.
+---
 
+## Environment Diagram
+
+```text
+                    CorpNet
+                 10.0.0.0/24
+
+                         │
+                         │
+     ┌─────────────────────────────────────┐
+     │                                     │
+     │  DC01       10.0.0.10    Static     │
+     │  FS01       10.0.0.20    Static     │
+     │  MECM01     10.0.0.30    Static     │
+     │  MON01      10.0.0.40    Static     │
+     │  BKP01      10.0.0.50    Static     │
+     │                                     │
+     │  WIN11-01   DHCP         Dynamic    │
+     │  WIN11-02   DHCP         Dynamic    │
+     └─────────────────────────────────────┘
+```
+
+---
+
+## Services Implemented
+
+### DC01
+- Active Directory Domain Services (AD DS)
+- DNS
+- DHCP
+- Organizational Units
+- User Administration
+- Group Administration
+- Group Policy Management
+
+### FS01
+- File Shares
+- NTFS Permissions
+- Folder Access Management
+- Department File Storage
+
+### MECM01
+- Operating System Deployment
+- Software Deployment
+- Patch Management
+- Endpoint Inventory
+- Device Management
+
+### MON01
+- Server Monitoring
+- Network Monitoring
+- Performance Monitoring
+- Alert Management
+- Infrastructure Health Monitoring
+
+### BKP01
+- Backup Jobs
+- Recovery Testing
+- Disaster Recovery
+- System Restore Operations
+
+---
+
+## Active Directory Structure
+
+```text
+corp.sysadminlab.local
+
+├── Users
+│   ├── IT
+│   ├── HR
+│   └── Finance
+│
+├── Computers
+│   ├── Servers
+│   └── Workstations
+│
+├── Groups
+│   ├── IT_Admins
+│   ├── HR_Users
+│   └── Finance_Users
+│
+└── Service Accounts
+```
+
+---
+
+## Skills Demonstrated
+
+- Windows Server Administration
+- Active Directory Administration
+- DNS Administration
+- DHCP Administration
+- Group Policy Management
+- Microsoft Endpoint Configuration Manager (MECM/SCCM)
+- File Server Administration
+- Infrastructure Monitoring
+- Backup and Recovery
+- PowerShell Automation
+- Identity and Access Management (IAM)
+- Network Troubleshooting
+- Endpoint Management
+
+---
+
+## Technologies
+
+- Windows Server 2025
+- Windows 11 Enterprise
+- Hyper-V
+- Active Directory
+- DNS
+- DHCP
+- Group Policy
+- MECM / SCCM
+- Microsoft 365
+- PowerShell
+- PRTG / SolarWinds
+- Veeam Backup & Replication
+
+---
+
+> All systems are deployed and managed within an isolated enterprise lab environment for system administration training, testing, and professional development.
 ---
 
 ## 📂 Featured Projects
