@@ -259,16 +259,39 @@ This lab is about creatinf the folders. sjare thek using smb configutr avtibe di
 
 ## 🛠️ Upcoming Projects
 
-My ongoing learning roadmap includes:
+My ongoing roadmap for building a complete enterprise System Administration lab:
 
+- [ ] Join Windows 11 workstation to the Active Directory domain
+- [ ] Verify DNS name resolution and domain connectivity
+- [ ] Create Organizational Units (OUs)
+- [ ] Create and manage Active Directory users and groups
+- [ ] Configure DHCP services and scope options
+- [ ] Implement account password policies
+- [ ] Implement account lockout policies
 - [ ] Configure and deploy Group Policy Objects (GPOs)
-- [ ] Configure shared folders and NTFS permissions
-- [ ] Practice PowerShell user administration
-- [ ] Implement account password and lockout policies
-- [ ] Configure DHCP services
-- [ ] Practice Windows Server backup and recovery
+- [ ] Create administrative and department security groups
+- [ ] Configure shared folders on FS01
+- [ ] Implement NTFS and share permissions
+- [ ] Configure mapped network drives using Group Policy
+- [ ] Practice PowerShell user and group administration
+- [ ] Automate Active Directory tasks with PowerShell
+- [ ] Deploy and configure WSUS01
+- [ ] Configure Windows Update management through Group Policy
+- [ ] Deploy and configure CA01 (Active Directory Certificate Services)
+- [ ] Configure certificate auto-enrollment
+- [ ] Deploy and configure MECM01
+- [ ] Perform software deployment using MECM
+- [ ] Configure endpoint inventory and reporting
+- [ ] Deploy and configure MON01 monitoring services
+- [ ] Configure server and service monitoring alerts
+- [ ] Deploy and configure BKP01 backup services
+- [ ] Perform backup and recovery testing
 - [ ] Implement Windows Server security hardening
+- [ ] Configure auditing and security monitoring
+- [ ] Deploy Windows Admin Center
+- [ ] Document administrative procedures and server configurations
 - [ ] Explore Microsoft Entra ID and hybrid identity
+- [ ] Integrate Microsoft 365 services with the lab environment
 
 Each project will include documentation, configuration steps, troubleshooting notes, and a recorded walkthrough when available.
 
