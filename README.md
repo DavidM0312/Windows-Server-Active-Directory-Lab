@@ -25,13 +25,13 @@ My goal is to transition into a **Systems Administrator** role, supporting secur
 
 | Category | Technologies & Skills |
 |---|---|
-| Operating Systems | Windows Server 2019, Windows Server 2025, Windows 10/11 |
+| Operating Systems | Windows Server 2025, Windows 11 |
 | Identity Management | Active Directory, Organizational Units, User Accounts, Security Groups |
 | Networking | TCP/IP, DNS, DHCP, VPN, Network Troubleshooting |
-| Infrastructure | VirtualBox, Virtual Machines, Domain Controllers |
+| Infrastructure | Hyper-V, Domain Controllers |
 | Microsoft Technologies | Microsoft 365, Outlook, Teams |
 | Systems Administration | Domain Joining, Account Administration, Access Management |
-| IT Service Management | ServiceNow, CA Service Desk, Incident Management |
+| IT Service Management | ServiceNow, ECMT, CA Service Desk|
 | Endpoint Support | Imaging, BIOS Configuration, Hardware Diagnostics, Workstation Refreshes |
 | Currently Learning | Group Policy, PowerShell, Windows Server Administration |
 
