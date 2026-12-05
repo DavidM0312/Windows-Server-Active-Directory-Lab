@@ -47,18 +47,6 @@ I maintain a virtualized Windows infrastructure environment to strengthen my pra
 
 This lab simulates a small enterprise IT environment built using Microsoft technologies. The environment is designed for hands-on experience with Active Directory, Windows Server administration, endpoint management, monitoring, backup and recovery, networking, and PowerShell automation.
 
-## Infrastructure
-
-| Server Name | Role | IP Address | Assignment |
-|------------|------|------------|------------|
-| DC01 | Active Directory, DNS, DHCP | 10.0.0.10 | Static |
-| FS01 | File Server | 10.0.0.20 | Static |
-| MECM01 | Microsoft Endpoint Configuration Manager (MECM/SCCM) | 10.0.0.30 | Static |
-| MON01 | Monitoring Server | 10.0.0.40 | Static |
-| BKP01 | Backup & Recovery Server | 10.0.0.50 | Static |
-| WIN11-01 | Administrator Workstation | DHCP | Dynamic |
-| WIN11-02 | User Workstation | DHCP | Dynamic |
-
 ---
 
 ## Network Configuration
@@ -75,111 +63,132 @@ This lab simulates a small enterprise IT environment built using Microsoft techn
 
 ---
 
-## Environment Diagram
+# 🏢 Enterprise System Administration Lab
 
-```text
-                    CorpNet
-                 10.0.0.0/24
+## Lab Overview
 
-                         │
-                         │
-     ┌─────────────────────────────────────┐
-     │                                     │
-     │  DC01       10.0.0.10    Static     │
-     │  FS01       10.0.0.20    Static     │
-     │  MECM01     10.0.0.30    Static     │
-     │  MON01      10.0.0.40    Static     │
-     │  BKP01      10.0.0.50    Static     │
-     │                                     │
-     │  WIN11-01   DHCP         Dynamic    │
-     │  WIN11-02   DHCP         Dynamic    │
-     └─────────────────────────────────────┘
-```
+| Server Name | Role | IP Address | Assignment |
+|------------|------|------------|------------|
+| DC01 | Active Directory, DNS, DHCP | 10.0.0.10 | Static |
+| FS01 | File Server | 10.0.0.20 | Static |
+| MECM01 | Endpoint Management (SCCM/MECM) | 10.0.0.30 | Static |
+| MON01 | Infrastructure Monitoring | 10.0.0.40 | Static |
+| BKP01 | Backup & Recovery | 10.0.0.50 | Static |
+| WSUS01 | Windows Server Update Services | 10.0.0.60 | Static |
+| CA01 | Certificate Authority (PKI) | 10.0.0.70 | Static |
+| WIN11-01 | IT Administrator Workstation | DHCP | Dynamic |
+| WIN11-02 | Standard User Workstation | DHCP | Dynamic |
 
 ---
 
-## Services Implemented
+# Server Roles
 
-### DC01
-- Active Directory Domain Services (AD DS)
+## DC01
+### Services
+- Active Directory Domain Services
 - DNS
 - DHCP
-- Organizational Units
-- User Administration
-- Group Administration
-- Group Policy Management
+- Group Policy
 
-### FS01
+### Responsibilities
+- User Management
+- Authentication
+- Authorization
+- Domain Administration
+
+---
+
+## FS01
+### Services
 - File Shares
 - NTFS Permissions
-- Folder Access Management
-- Department File Storage
 
-### MECM01
-- Operating System Deployment
+### Responsibilities
+- Shared Storage
+- Department File Access
+- Permission Management
+
+---
+
+## MECM01
+### Services
+- Microsoft Endpoint Configuration Manager
+
+### Responsibilities
 - Software Deployment
+- Operating System Deployment
 - Patch Management
-- Endpoint Inventory
-- Device Management
+- Device Inventory
 
-### MON01
+---
+
+## MON01
+### Services
+- PRTG / SolarWinds / Zabbix
+
+### Responsibilities
 - Server Monitoring
 - Network Monitoring
-- Performance Monitoring
-- Alert Management
-- Infrastructure Health Monitoring
+- Alerting
+- Reporting
 
-### BKP01
+---
+
+## BKP01
+### Services
+- Veeam Backup & Replication
+
+### Responsibilities
 - Backup Jobs
-- Recovery Testing
 - Disaster Recovery
-- System Restore Operations
+- System Recovery Testing
 
 ---
 
-## Active Directory Structure
+## WSUS01
+### Services
+- Windows Server Update Services
 
-```text
-corp.sysadminlab.local
-
-├── Users
-│   ├── IT
-│   ├── HR
-│   └── Finance
-│
-├── Computers
-│   ├── Servers
-│   └── Workstations
-│
-├── Groups
-│   ├── IT_Admins
-│   ├── HR_Users
-│   └── Finance_Users
-│
-└── Service Accounts
-```
+### Responsibilities
+- Windows Updates
+- Patch Approval
+- Patch Testing
+- Compliance Reporting
 
 ---
 
-## Skills Demonstrated
+## CA01
+### Services
+- Active Directory Certificate Services (AD CS)
+
+### Responsibilities
+- Public Key Infrastructure (PKI)
+- SSL Certificates
+- Auto Enrollment
+- Certificate Lifecycle Management
+
+---
+
+# Skills Demonstrated
 
 - Windows Server Administration
 - Active Directory Administration
-- DNS Administration
-- DHCP Administration
+- DNS & DHCP Administration
 - Group Policy Management
-- Microsoft Endpoint Configuration Manager (MECM/SCCM)
-- File Server Administration
+- PKI & Certificate Services
+- Windows Update Management
+- Endpoint Management (MECM/SCCM)
 - Infrastructure Monitoring
-- Backup and Recovery
+- Backup & Recovery
+- File Server Administration
 - PowerShell Automation
-- Identity and Access Management (IAM)
+- Identity & Access Management
 - Network Troubleshooting
-- Endpoint Management
+- Hyper-V Administration
 
 ---
 
-## Technologies
+# Technologies
 
 - Windows Server 2025
 - Windows 11 Enterprise
@@ -188,15 +197,17 @@ corp.sysadminlab.local
 - DNS
 - DHCP
 - Group Policy
+- WSUS
+- AD CS (PKI)
 - MECM / SCCM
 - Microsoft 365
 - PowerShell
-- PRTG / SolarWinds
+- SolarWinds / PRTG
 - Veeam Backup & Replication
 
 ---
 
-> All systems are deployed and managed within an isolated enterprise lab environment for system administration training, testing, and professional development.
+> All systems are deployed and managed within an isolated enterprise lab environment designed to simulate real-world System Administrator responsibilities.
 ---
 
 ## 📂 Featured Projects
