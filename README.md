@@ -37,10 +37,6 @@ My goal is to transition into a **Systems Administrator** role, supporting secur
 
 ---
 
-## 🚀 Systems Administration Home Lab
-
-I maintain a virtualized Windows infrastructure environment to strengthen my practical administration, troubleshooting, and infrastructure management skills.
-
 # 🏢 Enterprise System Administration Lab
 
 ## Lab Overview
